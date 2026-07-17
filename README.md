@@ -1,28 +1,28 @@
-# General Knowledge Quiz
+# DecodeLabs Internship - Project 4
 
-## Project Overview
+## Project Title
+General Knowledge Quiz Application
 
-This project is developed as part of the DecodeLabs Internship Python Programming tasks.
-
-The General Knowledge Quiz is a Python-based console application that asks users three general knowledge questions, checks their answers, calculates their score, and displays performance feedback.
+## Description
+This project is a Python-based General Knowledge Quiz application.
+The program asks multiple-choice questions from the user and calculates the final score.
 
 ## Features
-
-- User friendly quiz interface
-- Three multiple general knowledge questions
-- Automatic answer checking
-- Score calculation system
-- Performance feedback
+- Multiple choice questions
+- User input handling
+- Score calculation
+- Final result display
 
 ## Technologies Used
-
 - Python
 
 ## How to Run
+Run the following command:
 
-1. Download the project files.
-2. Open terminal in project folder.
-3. Run:
+python general_knowledge_quiz.py
+
+## Author
+Izza Zahid
 
 python general_knowledge_quiz.py
 
